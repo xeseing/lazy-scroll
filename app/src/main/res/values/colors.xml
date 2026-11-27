@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Light palette (iOS-style grouped settings). Dark values live in values-night/colors.xml. -->
+<resources>
+    <color name="bg">#FFF2F2F7</color>
+    <color name="group">#FFFFFFFF</color>
+    <color name="text">#FF000000</color>
+    <color name="text2">#FF8E8E93</color>
+    <color name="separator">#FFC6C6C8</color>
+    <color name="accent">#FF007AFF</color>
+    <color name="warn">#FFFF9500</color>
+    <color name="switch_on">#FF34C759</color>
+    <color name="switch_off">#FFE9E9EA</color>
+    <color name="launcher_bg">#FF000000</color>
+    <bool name="light_system_bars">true</bool>
+</resources>

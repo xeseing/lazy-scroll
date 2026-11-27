@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark palette. -->
+<resources>
+    <color name="bg">#FF000000</color>
+    <color name="group">#FF1C1C1E</color>
+    <color name="text">#FFFFFFFF</color>
+    <color name="separator">#FF38383A</color>
+    <color name="accent">#FF0A84FF</color>
+    <color name="warn">#FFFF9F0A</color>
+    <color name="switch_on">#FF30D158</color>
+    <color name="switch_off">#FF39393D</color>
+    <bool name="light_system_bars">false</bool>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Outlined "skip next" glyph turned to point down (= next reel), in the apps' own action-icon style.
+  Drawn at 30dp, so 1 viewport unit = 1.25dp: white stroke 1.6 (≈2dp) over a slightly wider, offset dark copy
+  that keeps it readable on bright video (window elevation would be clipped).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="30dp"
+    android:height="30dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group android:translateY="0.5">
+        <path
+            android:pathData="M7,5L17,5L12,12.5Z M7,17.5L17,17.5"
+            android:strokeWidth="2.8"
+            android:strokeColor="#66000000"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+    <path
+        android:pathData="M7,5L17,5L12,12.5Z M7,17.5L17,17.5"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

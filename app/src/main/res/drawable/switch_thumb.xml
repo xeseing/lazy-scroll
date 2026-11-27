@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  27dp white knob with a 2dp gap inside the 31dp-tall track. The 6dp side padding lets the knob overlap the
+  track's rounded ends (Switch subtracts it from the thumb width), so the switch ends up 50dp wide.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:paddingLeft="6dp"
+    android:paddingRight="6dp">
+    <item android:bottom="2dp" android:left="2dp" android:right="2dp" android:top="2dp">
+        <shape android:shape="oval">
+            <solid android:color="#FFFFFFFF" />
+            <stroke android:width="0.5dp" android:color="#1F000000" />
+            <size android:width="27dp" android:height="27dp" />
+        </shape>
+    </item>
+</layer-list>

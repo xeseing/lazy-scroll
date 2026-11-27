@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- iOS-Settings-style grouped list. fitsSystemWindows keeps it clear of the bars under forced edge-to-edge. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="40dp">
+
+        <TextView
+            style="@style/LargeTitle"
+            android:layout_marginTop="28dp"
+            android:text="@string/app_name" />
+
+        <!-- Master switch -->
+        <LinearLayout
+            android:id="@+id/groupMaster"
+            style="@style/Group"
+            android:layout_marginTop="20dp">
+
+            <LinearLayout
+                android:id="@+id/rowMaster"
+                style="@style/Row">
+
+                <TextView
+                    style="@style/RowTitle"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/app_name" />
+
+                <Switch
+                    android:id="@+id/masterSwitch"
+                    style="@style/ToggleSwitch"
+                    android:contentDescription="@string/app_name" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/masterFooter"
+            style="@style/SectionFooter"
+            android:text="@string/master_footer" />
+
+        <!-- Options -->
+        <TextView
+            style="@style/SectionHeader"
+            android:text="@string/options" />
+
+        <LinearLayout
+            android:id="@+id/groupOptions"
+            style="@style/Group">
+
+            <LinearLayout
+                android:id="@+id/rowAutoSkip"
+                style="@style/Row">
+
+                <TextView
+                    style="@style/RowTitle"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/auto_skip_title" />
+
+                <Switch
+                    android:id="@+id/autoSkipSwitch"
+                    style="@style/ToggleSwitch"
+                    android:contentDescription="@string/auto_skip_title" />
+            </LinearLayout>
+
+            <View style="@style/Separator" />
+
+            <LinearLayout
+                android:id="@+id/rowOverlay"
+                style="@style/Row">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/RowTitle"
+                        android:text="@string/overlay_title" />
+
+                    <TextView
+                        style="@style/RowSubtitle"
+                        android:layout_marginTop="1dp"
+                        android:text="@string/overlay_desc" />
+                </LinearLayout>
+
+                <Switch
+                    android:id="@+id/overlaySwitch"
+                    style="@style/ToggleSwitch"
+                    android:contentDescription="@string/overlay_title" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Setup -->
+        <TextView
+            style="@style/SectionHeader"
+            android:text="@string/setup" />
+
+        <LinearLayout
+            android:id="@+id/groupSetup"
+            style="@style/Group">
+
+            <include
+                android:id="@+id/rowA11y"
+                layout="@layout/row_value" />
+
+            <View style="@style/Separator" />
+
+            <include
+                android:id="@+id/rowBattery"
+                layout="@layout/row_value" />
+
+            <View style="@style/Separator" />
+
+            <include
+                android:id="@+id/rowTile"
+                layout="@layout/row_value" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tileHint"
+            style="@style/SectionFooter"
+            android:text="@string/tile_hint"
+            android:visibility="gone" />
+
+        <TextView
+            style="@style/SectionFooter"
+            android:text="@string/setup_footer" />
+
+        <!-- About -->
+        <TextView
+            style="@style/SectionHeader"
+            android:text="@string/about" />
+
+        <LinearLayout
+            android:id="@+id/groupAbout"
+            style="@style/Group">
+
+            <include
+                android:id="@+id/rowMadeBy"
+                layout="@layout/row_value" />
+
+            <View style="@style/Separator" />
+
+            <include
+                android:id="@+id/rowVersion"
+                layout="@layout/row_value" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/SectionFooter"
+            android:text="@string/about_footer" />
+    </LinearLayout>
+</ScrollView>
