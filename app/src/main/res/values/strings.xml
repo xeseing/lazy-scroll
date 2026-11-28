@@ -1,14 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Reel Auto-Next</string>
-    <string name="tile_label">Reel Auto-Next</string>
-    <string name="a11y_description">Skips Instagram Reels and YouTube Shorts when they finish, and can show a floating Next button. It only reads the video\'s progress bar: no screenshots are taken, and nothing is stored or sent anywhere.</string>
+    <string name="app_name">Lazy Scroll</string>
+    <string name="tile_label">Lazy Scroll</string>
+    <string name="a11y_description">Lazy Scroll skips Instagram Reels and YouTube Shorts when they finish, and can show a floating Next button. It only reads the video\'s progress bar: no screenshots are taken, and nothing is stored or sent anywhere.</string>
     <string name="next_cd">Next reel</string>
     <string name="on">On</string>
     <string name="off">Off</string>
 
-    <string name="master_footer">Skips Instagram Reels and YouTube Shorts when they finish.</string>
-    <string name="master_footer_setup">Turn on the accessibility service below to start.</string>
+    <string name="tagline">Auto-skip Reels &amp; Shorts</string>
+    <string name="state_skipping">Skipping when videos finish</string>
+    <string name="state_button_only">Next button only</string>
+    <string name="state_nothing">Both options below are off</string>
+    <string name="state_paused">Paused — nothing runs</string>
+    <string name="notice_setup">The accessibility service is off.</string>
+    <string name="set_up">Set up</string>
 
     <string name="options">Options</string>
     <string name="auto_skip_title">Auto-skip when finished</string>
@@ -16,18 +21,17 @@
     <string name="overlay_desc">On the left, level with the like button</string>
 
     <string name="setup">Setup</string>
-    <string name="a11y_title">Accessibility</string>
+    <string name="a11y_title">Accessibility service</string>
     <string name="battery_title">Battery</string>
     <string name="battery_unrestricted">Unrestricted</string>
     <string name="battery_optimised">Optimised</string>
     <string name="tile_title">Quick Settings tile</string>
     <string name="tile_add">Add</string>
-    <string name="tile_hint">Swipe down twice › ✎ edit › drag Reel Auto-Next into your tiles.</string>
-    <string name="setup_footer">If Accessibility is greyed out: App info › ⋮ › Allow restricted settings.</string>
+    <string name="tile_hint">Swipe down twice › ✎ edit › drag Lazy Scroll into your tiles.</string>
+    <string name="restricted_help">Greyed out?\n1. Tap \"App info\" below → ⋮ (top right) → Allow restricted settings.\n2. Come back and turn on Accessibility.</string>
+    <string name="app_info">App info</string>
 
-    <string name="about">About</string>
-    <string name="made_by_title">Made by</string>
-    <string name="made_by">xeseing</string>
-    <string name="version_title">Version</string>
-    <string name="about_footer">For the lazy scrollers.\nNo screenshots. Nothing leaves your phone.</string>
+    <string name="about_made_by">Made by xeseing · v%1$s</string>
+    <string name="about_tagline">For the lazy scrollers.</string>
+    <string name="about_privacy">No screenshots. Nothing leaves your phone.</string>
 </resources>

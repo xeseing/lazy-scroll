@@ -1,20 +1,28 @@
-# Lazy Scroll (Reel Auto-Next)
+# Lazy Scroll
 
 For all the lazy guys: I have this app that auto-scrolls your Reels and YT Shorts. It also has a skip button, so you don't have to move your hand in a downward direction.
 
 *For the lazy scrollers.* Made by **xeseing**.
 
 ## Download
-1. Get `lazy-scroll-v1.1.apk` from the [latest release](https://github.com/xeseing/lazy-scroll/releases/latest) and open it on your Android phone (Android 11 or newer). Allow installing from your browser or file manager when asked.
-2. Open **Reel Auto-Next** and follow the **Setup** list. Turn on its accessibility service. If the toggle is greyed out, open App info › ⋮ › **Allow restricted settings**, then try again.
+1. Get `lazy-scroll-v1.2.apk` from the [latest release](https://github.com/xeseing/lazy-scroll/releases/latest) and open it on your Android phone (Android 11 or newer). Allow installing from your browser or file manager when asked.
+2. Open **Lazy Scroll** and follow the **Setup** list. Turn on its accessibility service.
+
+**"Lazy Scroll" is greyed out in Accessibility?** That's Android's "restricted settings" protection for apps installed from a browser, not a bug. It takes 20 seconds:
+1. Settings › Apps › **Lazy Scroll** › **⋮** (top right) › **Allow restricted settings** (confirm with your PIN/fingerprint).
+2. Settings › Accessibility › Installed apps › **Lazy Scroll** › turn it **on**.
+
+The app shows these steps (with an **App info** shortcut) until the service is on.
+
+**Updating:** install the newer APK over the old one; your settings and the accessibility permission are kept.
 3. Turn on the main switch and open Instagram Reels or YouTube Shorts.
 
-When an Instagram Reel or a YouTube Short finishes, Reel Auto-Next swipes to the next one for you. It can also show a small floating **Next** button. It is a small sideloaded Android app (Android 11+) with no network access, no analytics and no third-party libraries. It takes no screenshots, and nothing leaves your phone.
+When an Instagram Reel or a YouTube Short finishes, Lazy Scroll swipes to the next one for you. It can also show a small floating **Next** button. It is a small sideloaded Android app (Android 11+) with no network access, no analytics and no third-party libraries. It takes no screenshots, and nothing leaves your phone.
 
 ## Using it
 The app's main screen is a short settings list.
 
-- **Reel Auto-Next** is the master switch. The Quick Settings tile toggles the same switch. When it is **off**, the app is completely idle:
+- The big **On / Off** card is the master switch. The Quick Settings tile toggles the same switch. When it is **off**, the app is completely idle:
   - No button is shown, and nothing is skipped.
   - The accessibility service asks the system for no events.
   - No timers or receivers run.
@@ -22,7 +30,7 @@ The app's main screen is a short settings list.
   - **Auto-skip when finished** (default on): swipes to the next video when its progress bar reaches the end.
   - **Next button** (default on): a plain white "skip" icon on the left edge, level with the like button. Tap it to skip right away.
 - **Setup**:
-  - **Accessibility**: turn on the Reel Auto-Next service.
+  - **Accessibility service**: turn on the Lazy Scroll service. If it is greyed out, the app shows the two steps to allow it.
   - **Battery**: set it to **Unrestricted**, so Android doesn't stop the service.
   - **Quick Settings tile**: optional.
 
@@ -51,10 +59,10 @@ The app's main screen is a short settings list.
    If the SDK is not found, create `local.properties` containing `sdk.dir=C:\\Users\\<you>\\AppData\\Local\\Android\\Sdk`.
 
 ## Phone setup
-1. Open the app, tap **Accessibility**, go to **Installed apps**, open **Reel Auto-Next**, and turn it on.
+1. Open the app, tap **Accessibility service**, go to **Installed apps**, open **Lazy Scroll**, and turn it on.
 2. If that switch is greyed out ("Restricted setting"), open **App info**, then ⋮, then **Allow restricted settings**, and try again.
 3. Tap **Battery** and select **Unrestricted**.
-4. Turn on the **Reel Auto-Next** switch. Optionally, add the Quick Settings tile.
+4. Turn on the **On / Off** card. Optionally, add the Quick Settings tile.
 
 ## Logs
 ```

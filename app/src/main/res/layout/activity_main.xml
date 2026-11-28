@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- iOS-Settings-style grouped list. fitsSystemWindows keeps it clear of the bars under forced edge-to-edge. -->
+<!-- fitsSystemWindows keeps content clear of the bars under forced edge-to-edge. -->
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:fitsSystemWindows="true">
@@ -9,49 +10,102 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:paddingBottom="40dp">
+        android:paddingHorizontal="20dp"
+        android:paddingTop="28dp"
+        android:paddingBottom="32dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableStart="@drawable/ic_mark"
+            android:drawablePadding="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center_vertical"
+            android:text="@string/app_name"
+            android:textColor="@color/text"
+            android:textSize="22sp" />
 
         <TextView
-            style="@style/LargeTitle"
-            android:layout_marginTop="28dp"
-            android:text="@string/app_name" />
+            style="@style/Secondary"
+            android:layout_marginTop="6dp"
+            android:text="@string/tagline"
+            android:textSize="15sp" />
 
-        <!-- Master switch -->
+        <!-- Hero status card: the whole card toggles the master switch. -->
         <LinearLayout
-            android:id="@+id/groupMaster"
-            style="@style/Group"
-            android:layout_marginTop="20dp">
+            android:id="@+id/hero"
+            style="@style/Surface"
+            android:layout_marginTop="24dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="20dp">
 
             <LinearLayout
-                android:id="@+id/rowMaster"
-                style="@style/Row">
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
 
-                <TextView
-                    style="@style/RowTitle"
+                <LinearLayout
                     android:layout_width="0dp"
+                    android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="@string/app_name" />
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/stateWord"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif-light"
+                        android:textColor="@color/text"
+                        android:textSize="40sp" />
+
+                    <TextView
+                        android:id="@+id/stateDesc"
+                        style="@style/Secondary"
+                        android:textSize="15sp" />
+                </LinearLayout>
 
                 <Switch
                     android:id="@+id/masterSwitch"
-                    style="@style/ToggleSwitch"
+                    style="@style/Pill"
                     android:contentDescription="@string/app_name" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/setupNotice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/Secondary"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="@string/notice_setup"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/setUpButton"
+                    style="@style/TextButton"
+                    android:text="@string/set_up" />
             </LinearLayout>
         </LinearLayout>
 
-        <TextView
-            android:id="@+id/masterFooter"
-            style="@style/SectionFooter"
-            android:text="@string/master_footer" />
-
         <!-- Options -->
         <TextView
-            style="@style/SectionHeader"
+            style="@style/Label"
             android:text="@string/options" />
 
         <LinearLayout
-            android:id="@+id/groupOptions"
-            style="@style/Group">
+            android:id="@+id/options"
+            style="@style/Surface">
 
             <LinearLayout
                 android:id="@+id/rowAutoSkip"
@@ -65,11 +119,11 @@
 
                 <Switch
                     android:id="@+id/autoSkipSwitch"
-                    style="@style/ToggleSwitch"
+                    style="@style/Pill"
                     android:contentDescription="@string/auto_skip_title" />
             </LinearLayout>
 
-            <View style="@style/Separator" />
+            <View style="@style/Divider" />
 
             <LinearLayout
                 android:id="@+id/rowOverlay"
@@ -86,76 +140,82 @@
                         android:text="@string/overlay_title" />
 
                     <TextView
-                        style="@style/RowSubtitle"
-                        android:layout_marginTop="1dp"
+                        style="@style/Secondary"
+                        android:layout_marginTop="2dp"
                         android:text="@string/overlay_desc" />
                 </LinearLayout>
 
                 <Switch
                     android:id="@+id/overlaySwitch"
-                    style="@style/ToggleSwitch"
+                    style="@style/Pill"
                     android:contentDescription="@string/overlay_title" />
             </LinearLayout>
         </LinearLayout>
 
         <!-- Setup -->
         <TextView
-            style="@style/SectionHeader"
+            android:id="@+id/setupLabel"
+            style="@style/Label"
             android:text="@string/setup" />
 
         <LinearLayout
-            android:id="@+id/groupSetup"
-            style="@style/Group">
+            android:id="@+id/setup"
+            style="@style/Surface">
 
             <include
                 android:id="@+id/rowA11y"
-                layout="@layout/row_value" />
+                layout="@layout/row_setup" />
 
-            <View style="@style/Separator" />
+            <!-- Shown only while the service is off: Android blocks it for sideloaded apps until allowed. -->
+            <LinearLayout
+                android:id="@+id/restrictedHelp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="38dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="4dp"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/Secondary"
+                    android:lineSpacingExtra="3dp"
+                    android:text="@string/restricted_help" />
+
+                <TextView
+                    android:id="@+id/appInfoButton"
+                    style="@style/TextButton"
+                    android:text="@string/app_info" />
+            </LinearLayout>
+
+            <View style="@style/Divider" />
 
             <include
                 android:id="@+id/rowBattery"
-                layout="@layout/row_value" />
+                layout="@layout/row_setup" />
 
-            <View style="@style/Separator" />
+            <View style="@style/Divider" />
 
             <include
                 android:id="@+id/rowTile"
-                layout="@layout/row_value" />
+                layout="@layout/row_setup" />
         </LinearLayout>
 
         <TextView
             android:id="@+id/tileHint"
-            style="@style/SectionFooter"
+            style="@style/Secondary"
+            android:layout_marginStart="4dp"
+            android:layout_marginTop="8dp"
             android:text="@string/tile_hint"
             android:visibility="gone" />
 
-        <TextView
-            style="@style/SectionFooter"
-            android:text="@string/setup_footer" />
-
         <!-- About -->
         <TextView
-            style="@style/SectionHeader"
-            android:text="@string/about" />
-
-        <LinearLayout
-            android:id="@+id/groupAbout"
-            style="@style/Group">
-
-            <include
-                android:id="@+id/rowMadeBy"
-                layout="@layout/row_value" />
-
-            <View style="@style/Separator" />
-
-            <include
-                android:id="@+id/rowVersion"
-                layout="@layout/row_value" />
-        </LinearLayout>
-
-        <TextView
-            style="@style/SectionFooter"
-            android:text="@string/about_footer" />
+            android:id="@+id/about"
+            style="@style/Secondary"
+            android:layout_width="match_parent"
+            android:layout_marginTop="40dp"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp" />
     </LinearLayout>
 </ScrollView>

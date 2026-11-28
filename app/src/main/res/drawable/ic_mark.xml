@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App mark for the header: rounded square with the launcher's double chevron (inverts in dark mode). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="28"
+    android:viewportHeight="28">
+    <path
+        android:fillColor="@color/mark_bg"
+        android:pathData="M7,0H21A7,7 0,0 1,28 7V21A7,7 0,0 1,21 28H7A7,7 0,0 1,0 21V7A7,7 0,0 1,7 0Z" />
+    <path
+        android:pathData="M9,13L14,8L19,13"
+        android:strokeWidth="2.2"
+        android:strokeColor="@color/mark_fg"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M9,19L14,14L19,19"
+        android:strokeAlpha="0.7"
+        android:strokeWidth="2.2"
+        android:strokeColor="@color/mark_fg"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

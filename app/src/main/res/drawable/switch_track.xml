@@ -1,19 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
-<selector xmlns:android="http://schemas.android.com/apk/res/android">
+<selector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:enterFadeDuration="150"
+    android:exitFadeDuration="150">
     <item android:state_checked="true">
         <shape>
-            <solid android:color="@color/switch_on" />
-            <corners android:radius="15.5dp" />
-            <size android:width="50dp" android:height="31dp" />
-            <padding android:left="6dp" android:right="6dp" />
+            <solid android:color="@color/accent" />
+            <corners android:radius="16dp" />
+            <size android:width="56dp" android:height="32dp" />
+            <padding android:left="4dp" android:right="4dp" />
         </shape>
     </item>
     <item>
         <shape>
-            <solid android:color="@color/switch_off" />
-            <corners android:radius="15.5dp" />
-            <size android:width="50dp" android:height="31dp" />
-            <padding android:left="6dp" android:right="6dp" />
+            <solid android:color="@color/toggle_off" />
+            <corners android:radius="16dp" />
+            <size android:width="56dp" android:height="32dp" />
+            <padding android:left="4dp" android:right="4dp" />
         </shape>
     </item>
 </selector>
